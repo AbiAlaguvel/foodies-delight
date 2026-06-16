@@ -1,0 +1,491 @@
+/* food.css */
+
+/* Reset default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fffdf9;
+  color: #333;
+  line-height: 1.8;
+}
+
+/* Header section */
+header {
+    background-color: #ff6f61; /* A warm red-orange for food theme */
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Container to align content */
+header .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo styling */
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Navigation menu */
+nav {
+    display: flex;
+    align-items: center;
+}
+nav ul.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+nav ul.nav-links li a:hover {
+    color: #ffe3dc;
+}
+
+
+/* food.css */
+
+footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 20px 0;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer-container p {
+    margin: 0;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+.footer-social {
+  text-align: center;
+}
+
+.footer-social .social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+.footer-social img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s;
+  align-items: center;
+}
+
+.footer-social a:hover img {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #6d4c41;
+  font-size: 14px;
+  color: #d7ccc8;
+}
+
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Ensure overall layout behaves as expected */
+
+/* Container styling */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Video styling */
+video {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    max-height: 500px;
+    margin-bottom: -5px;
+}
+
+/* Hero section */
+.hero {
+    background-color: rgba(255, 255, 255, 0.95);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    color: #e74c3c;
+    margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  color:#555;
+}
+
+/* Menu preview layout */
+.menu-preview {
+  background-color: #f9f9f9;
+  padding: 40px 20px;
+}
+
+.menu-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Each card style */
+.menu-card {
+  width: 250px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 20px;
+}
+
+.menu-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.menu-card h3 {
+  margin: 15px 0 10px;
+  font-size: 1.2em;
+  color: #222;
+}
+
+.menu-card p {
+  font-size: 0.95em;
+  color: #666;
+}
+
+
+/* Main container */
+.slider-container {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Slides wrapper */
+.slides {
+  display: flex;
+  width: 500%; /* 5 slides */
+  transition: margin-left 0.5s ease;
+}
+
+/* Individual slide */
+.slide {
+  width: 20%;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+/* Dish styling */
+.dish {
+  width: 180px;
+  text-align: center;
+  margin: 10px;
+}
+
+.dish img {
+  width: 170px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.dish-name {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.dish-price {
+  color: green;
+  font-size: 14px;
+}
+
+/* Hide all radio buttons */
+input[type="radio"] {
+  display: none;
+}
+
+/* Slide navigation (positioning slides based on selected radio) */
+#slide1:checked ~ .slider-container .slides {
+  margin-left: 0%;
+}
+#slide2:checked ~ .slider-container .slides {
+  margin-left: -100%;
+}
+#slide3:checked ~ .slider-container .slides {
+  margin-left: -200%;
+}
+#slide4:checked ~ .slider-container .slides {
+  margin-left: -300%;
+}
+#slide5:checked ~ .slider-container .slides {
+  margin-left: -400%;
+}
+
+/* Navigation dots */
+.nav {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.nav label {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background-color: #bbb;
+  border-radius: 50%;
+  margin: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.nav label:hover {
+  background-color:#666;
+}
+
+
+/* Header Styling */
+.page-header {
+  background-color: #e67e22;
+  color: white;
+  text-align: center;
+  padding: 50px 20px 30px;
+}
+
+.page-header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.page-header p {
+  font-size: 18px;
+  color: #fbeee0;
+}
+
+/* About Section */
+.about-section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+  background-color: #fff;
+}
+
+.about-section h2 {
+  font-size: 30px;
+  color: #c0392b;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-section p {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* About Image */
+.about-image {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.about-image img {
+  width: 90%;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+}
+
+/* Contact Page Container */
+.contact-container {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+  display: grid;
+  align-items: start;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contact Info */
+.contact-info {
+  background-color: #fff5eb;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.contact-info h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #c0392b;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Contact Form */
+.contact-form {
+  background-color: #fff5eb;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.contact-form h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #c0392b;
+}
+
+.contact-form label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.contact-form button {
+  margin-top: 20px;
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+.contact-form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-top: 5px;
+}
+.contact-form button:hover {
+  background-color: #d35400;
+}
+
+/* Map Section */
+.map-container {
+  grid-column: span 2;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.map-container h2 {
+  font-size: 24px;
+  color: #c0392b;
+  margin-bottom: 20px;
+}
+
+.map-container iframe {
+  width: 100%;
+  max-width: 100%;
+  border: none;
+  border-radius: 10px;
+  height: 450px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .map-container {
+    grid-column: 1;
+  }
+}
+@media (max-width: 768px) {
+
+  header .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul.nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .slide {
+    gap: 10px;
+  }
+
+  .dish img {
+    width: 140px;
+    height: 100px;
+  }
+
+  .menu-card {
+    width: 100%;
+  }
+}
